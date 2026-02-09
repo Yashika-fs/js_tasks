@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Change Heading Text Using Javascript</title>
+</head>
+<body>
+    <h2 id="title">Before Click</h2>
+    <button onclick="changeText()">Click Me</button>
+    <script>
+        function changeText() {
+            document.getElementById("title").innerHTML = "After Click";
+        }
+        </script>
+</body>
+</html>
